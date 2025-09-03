@@ -1,0 +1,2 @@
+# wershok
+vse kruto chetko 
